@@ -152,4 +152,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0933-number-of-recent-calls) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
