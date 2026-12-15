@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0064-minimum-path-sum) |
 | [0174-dungeon-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0174-dungeon-game) |
 | [0209-minimum-size-subarray-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0525-contiguous-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0300-longest-increasing-subsequence) |
 ## Sliding Window
 |  |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0062-unique-paths) |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0412-fizz-buzz) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/3360-stone-removal-game) |
@@ -66,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 | [0525-contiguous-array](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0525-contiguous-array) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 ## Dynamic Programming
@@ -131,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0905-sort-array-by-parity) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
@@ -163,4 +168,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
