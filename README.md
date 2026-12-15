@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0525-contiguous-array) |
 | [0561-array-partition](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0561-array-partition) |
 | [0724-find-pivot-index](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0724-find-pivot-index) |
+| [0905-sort-array-by-parity](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0905-sort-array-by-parity) |
 | [0931-minimum-falling-path-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0931-minimum-falling-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0876-middle-of-the-linked-list) |
+| [0905-sort-array-by-parity](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0905-sort-array-by-parity) |
 ## Combinatorics
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0561-array-partition) |
+| [0905-sort-array-by-parity](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0905-sort-array-by-parity) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 ## Counting Sort
 |  |
