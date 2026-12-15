@@ -146,10 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
@@ -169,4 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0268-missing-number) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
