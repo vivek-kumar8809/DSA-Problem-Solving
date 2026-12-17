@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0905-sort-array-by-parity) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Combinatorics
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
 |  |
 | ------- |
