@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0064-minimum-path-sum) |
 | [0174-dungeon-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0174-dungeon-game) |
 | [0209-minimum-size-subarray-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0072-edit-distance) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0561-array-partition) |
 ## Recursion
 |  |
