@@ -2,32 +2,36 @@ class Solution {
 public:
     ListNode* partition(ListNode* head, int x) {
 
-        ListNode* small = new ListNode(0);
-        ListNode* large = new ListNode(0);
+        ListNode* lo = new ListNode(0);
+        ListNode* hi = new ListNode(0);
 
-        ListNode* s = small;
-        ListNode* l = large;
+        ListNode* tl = lo;
+        ListNode* th = hi;
 
-        ListNode* temp = head;
+        ListNode* t = head;
 
-        while(temp != NULL) {
+        while(t != NULL) {
 
-            if(temp->val < x) {
-                s->next = temp;
-                s = s->next;
+            if(t->val < x) {
+
+                tl->next = t;
+                tl = tl->next;
+
             }
             else {
-                l->next = temp;
-                l = l->next;
+
+                th->next = t;
+                th = th->next;
+
             }
 
-            temp = temp->next;
+            t = t->next;
         }
 
-        l->next = NULL;
+        th->next = NULL;
 
-        s->next = large->next;
+        tl->next = hi->next;
 
-        return small->next;
+        return lo->next;
     }
 };
