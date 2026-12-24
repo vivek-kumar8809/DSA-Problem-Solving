@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0234-palindrome-linked-list) |
 | [0541-reverse-string-ii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0876-middle-of-the-linked-list) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0021-merge-two-sorted-lists) |
 | [0044-wildcard-matching](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0044-wildcard-matching) |
+| [0234-palindrome-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0234-palindrome-linked-list) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0876-middle-of-the-linked-list) |
@@ -221,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0023-merge-k-sorted-lists) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
